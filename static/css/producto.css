@@ -1,71 +1,71 @@
-/* Reset básico */
-* {
-  box-sizing: border-box;
+/* Configuración general */
+body {
+  background-color: #f3f4f6; 
+  font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333; /* Texto oscuro */
   margin: 0;
   padding: 0;
 }
 
-body {
-  font-family: 'Segoe UI', sans-serif;
-  background-color: #f8f9fa;
-  padding: 2rem;
-}
 
 .container {
-  max-width: 600px;
-  margin: auto;
-  background: white;
-  padding: 2rem;
-  border-radius: 30px;
-  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
-  border-color:#007bff;
+  background-color: white;
+  max-width: 700px;
+  margin: 60px auto;
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
 }
 
+/* Título */
 h1 {
   text-align: center;
-  margin-bottom: 1.5rem;
-  color: #333;
+  font-family: 'Montserrat', sans-serif;
+  color: #1e40af; 
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 25px;
 }
 
-.product-form {
-  display: flex;
-  flex-direction: column;
-}
-
+/* Etiquetas */
 label {
-  margin-top: 1rem;
   font-weight: 600;
-  color: #555;
+  color: #374151;
+  font-size: 15px;
+  margin-top: 12px;
 }
 
-input,
-select,
-textarea {
-  margin-top: 0.3rem;
-  padding: 0.7rem;
-  border: 1px solid #ccc;
-  border-radius: 4px;
-  font-size: 1rem;
-  width: 100%;
+/* Campos del formulario */
+input, textarea, select {
+  font-family: 'Poppins', sans-serif;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  padding: 10px;
+  transition: all 0.3s ease;
 }
 
-textarea {
-  resize: vertical;
+input:focus, textarea:focus, select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 5px rgba(37,99,235,0.3);
+  outline: none;
 }
 
+/* Botón */
 button {
-  margin-top: 2rem;
-  padding: 1rem;
-  background-color: #007bff;
+  width: 100%;
+  background-color: #2563eb;
   color: white;
-  font-size: 1rem;
-  font-weight: bold;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
   border: none;
-  border-radius: 4px;
+  padding: 12px;
+  border-radius: 8px;
   cursor: pointer;
-  transition: background 0.3s ease;
+  transition: background-color 0.3s ease;
 }
 
 button:hover {
-  background-color: #0056b3;
+  background-color: #1e3a8a;
 }
